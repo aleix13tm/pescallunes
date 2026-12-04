@@ -1,6 +1,6 @@
 # El quadern de criatures
 
-La pokedex de **Pescallunes**: les 101 criatures d'Osona, amb el dibuix del joc, el tipus, què són i on viuen, i com evolucionen. Al joc, el quadern te'l dona el director del Museu de la Torneria de Torelló.
+La pokedex de **Pescallunes**: les 102 criatures d'Osona, amb el dibuix del joc, el tipus, què són i on viuen, i com evolucionen. Al joc, el quadern te'l dona el director del Museu de la Torneria de Torelló.
 
 Valors base: vida / atac / defensa / velocitat.
 
@@ -107,6 +107,7 @@ Valors base: vida / atac / defensa / velocitat.
 | 099 | <img src="img/099.png" width="96" alt="Guillerdrac"> | **Guillerdrac** | Planta / Drac · llegendària | Drac de bosc. L'ànima salvatge de les Guilleries i el Montseny. | — | 106/112/106/100 |
 | 100 | <img src="img/100.png" width="96" alt="Ausona"> | **Ausona** | Acer / Psíquic · llegendària | Quimera / bou alat. L'origen de Vic (Ausa): camp, pedra i cultura. | — | 100/100/118/96 |
 | 101 | <img src="img/101.png" width="96" alt="Plenilúnia"> | **Plenilúnia** | Llum / Fada · llegendària | Esperit de la lluna. La lluna sencera, refeta amb els vuit bocins al Gorg del Saule. | — | 100/100/108/112 |
+| 102 | <img src="img/102.png" width="96" alt="Escolanet"> | **Escolanet** | Fada · llegendària | Talla de fusta. Vetlla les almoines del santuari de Rocaprevera, a Torelló. | — | 100/100/104/106 |
 
 ---
 
