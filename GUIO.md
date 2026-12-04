@@ -9,8 +9,7 @@ parèntesis, la marca de la partida (`flag`) que obre cada pas.
 | Marca | Vol dir |
 |---|---|
 | ✅ **Al joc** | Fet i jugable tal com s'explica aquí. |
-| 🔄 **Al joc, però canviarà** | Ja hi és, però d'una altra manera (sobretot, amb els Vigatans de la Boira en lloc dels nyerros i els cadells). S'explica com és ara i com serà. |
-| 🛠 **Per fer** | Decidit, però encara no és al joc. Els diàlegs són una proposta. |
+| 🛠 **Per fer** | Decidit, però encara no és al joc. Els diàlegs són una proposta. Si el joc ja hi té alguna cosa en aquell lloc (sobretot, els antics Vigatans de la Boira), la llista del final diu què cal canviar. |
 
 ---
 
@@ -23,11 +22,11 @@ parèntesis, la marca de la partida (`flag`) que obre cada pas.
 | **La teva família** | A casa, a Torelló, sempre dues persones. A cada partida, a l'atzar, és una mare i un pare, dos pares o dues mares. Una et cura les criatures, i l'altra et diu que tornis per sopar. | ✅ |
 | **La Laia**, la rival | La tafanera de la llegenda: et veu pescar la lluna i se'n riu. Et repta al llarg del viatge i, a poc a poc, es fa amiga teva. És fan de la Laia Sanz perquè tenen el mateix nom. | ✅ |
 | **El director del Museu de la Torneria** | Et dona el Quadern de criatures i la missió. | ✅ |
-| **Els nyerros** | Els dolents (1 de 2). Una colla de bandolers d'ara que diu que és hereva dels nyerros dels segles XVI i XVII, el bàndol que va prendre el nom del castell de la Nyerra, a Sant Pere de Torelló. Volen els bocins per manar a Osona. Es fan forts a la muntanya: Sant Pere i Bellmunt. Cap: la **Capitana Elisenda** (inventada). | 🛠 |
-| **Els cadells** | Els dolents (2 de 2). L'altre bàndol, els rivals de sempre dels nyerros. Volen el mateix, i sobretot que no ho tinguin els nyerros. Es fan forts a la Plana: Manlleu, Roda i Vic. Cap: el **Capità Bartomeu** (inventat). | 🛠 |
-| **Els Vigatans de la Boira** i el **Tinent Soler-Soler** | Els dolents d'ara al joc: barret, paraigua i aires de capital. Desapareixen: els seus llocs i combats passen als nyerros i als cadells. | 🔄 |
-| **La Rosa** | La guarda del santuari de Bellmunt. Et dona el mapa d'Osona. | ✅ (el que explica canviarà 🔄) |
-| **La Pilarín Bayés** | A Vic, al Passeig. Ara fa de contrapès dels Vigatans; després, dels dos bàndols. | 🔄 |
+| **Els nyerros** | Els dolents: una sola colla. Són bandolers d'ara que diuen ser hereus dels nyerros dels segles XVI i XVII, el bàndol que va prendre el nom del castell de la Nyerra, a Sant Pere de Torelló. Volen els bocins per manar a Osona. Tenen la base a la muntanya (Sant Pere, Bellmunt) i es passegen per tota la comarca. Tot ho tenen escrit en papers que diuen que és seu («Ho diu aquest paper. L'he escrit jo, però ho diu»). | 🛠 |
+| **La Capitana Elisenda** | La cap dels nyerros (inventada). | 🛠 |
+| **El Lloctinent Garriga** | El seu segon, a Bellmunt (inventat). | 🛠 |
+| **La Rosa** | La guarda del santuari de Bellmunt. Et dona el mapa d'Osona. | ✅ (el que explica 🛠) |
+| **La Pilarín Bayés** | A Vic, al Passeig. Els nyerros no li fan gens de por. | ✅ (la frase 🛠) |
 | **Els vuit mestres** | Cadascun guarda un bocí de lluna a la seva sala (vegeu l'Acte II). | ✅ |
 | **En Perot Rocaguinarda** | El bandoler cortès d'Oristà, nyerro de debò fa quatre-cents anys, al pont del Camí del Meandre. | ✅ (amb els nyerros d'ara, una frase nova 🛠) |
 | **El Consell del Meandre** | La lliga, a Sant Pere de Casserres: l'Abat Oliba, en Pep Sala, en Jaume Balmes, l'Ermessenda i en Guifré. | ✅ |
@@ -39,12 +38,12 @@ parèntesis, la marca de la partida (`flag`) que obre cada pas.
   llum, que s'escampen per Osona. Allà on en cau un, hi neixen criatures.
 - ✅ Si la lluna no torna a ser sencera abans del 31 de juliol vinent, s'apagarà per sempre. Has de recuperar els vuit
   bocins (que fan de medalles), guanyar la lliga i tornar a fer la lluna sencera.
-- 🛠 Sense la lluna, el Ter s'afebleix. A més, els nyerros i els cadells s'hi barallen: qui té l'aigua mana a la Plana.
+- 🛠 Sense la lluna, el Ter s'afebleix. A més, els nyerros volen quedar-se l'aigua: qui té l'aigua mana a la Plana.
   Al llarg del viatge, el riu baixa cada cop més prim, i al final el pantà de Sau és mig buit.
 
 **El to**: humor subtil i de la comarca. Hi ha la picabaralla de sempre entre Torelló i Vic, però de veïns, no de
-dolents. Hi ha també la boira de la Plana, les manies dels veïns, i nyerros i cadells que es barallen per tot. Res de
-tòpics gruixuts.
+dolents. Hi ha també la boira de la Plana, les manies dels veïns, i uns nyerros que es prenen massa seriosament
+quatre-cents anys d'història. Res de tòpics gruixuts.
 
 ---
 
@@ -93,7 +92,7 @@ ajuden a viure. Però ara la feina és teva, pescallunes: has de recuperar els v
 lluna.» A cada poble hi ha un mestre que en guarda un. T'ensenya a caçar: una criatura petita que ronda pel molí, per
 provar-ho. Et dona 5 lluneres i 3 poms de farigola, i t'envia a Torelló, al Museu de la Torneria (`regal`).
 
-### Escena 6 · Torelló, el Museu de la Torneria ✅ (una frase 🔄)
+### Escena 6 · Torelló, el Museu de la Torneria ✅ (una frase 🛠)
 **Director**: «Tu deus ser qui va pescar la lluna del Gorg del Saule! Tot Torelló en parla. Bé, tot Torelló i mig Vic.»
 / «Si la lluna no torna a ser sencera abans del 31 de juliol vinent, s'apagarà. Per sempre.» T'ha tornejat les tapes
 d'un quadern, de boix: el **Quadern de criatures** (`quadern`).
@@ -103,31 +102,23 @@ d'un quadern, de boix: el **Quadern de criatures** (`quadern`).
 La Sala del Ter, aquí a Torelló, és l'última: en Segimon només rep qui ja en porta set. (El porter de la sala diu que
 en Segimon és a l'Ajuntament, en una reunió pel tema dels pisos ocupats del poble, «i això va per llarg».)
 
-- 🔄 **Ara**: «La primera sala és a Manlleu, al sud… però la Colla de la Boira ha tancat el camí per ordre de Bellmunt.»
-- 🛠 **Serà**: «…però els nyerros han tancat el camí. Diuen que les ordres vénen de dalt de Bellmunt. I compte, que els
-  cadells tampoc no són gaire millors.»
+- 🛠 «La primera sala és a Manlleu, al sud… però els nyerros han tancat el camí. Diuen que les ordres vénen de dalt de
+  Bellmunt.»
 
-### Escena 7 · La Vall del Ges i el Camí de Sant Pere ✅ (el bandoler 🔄)
+### Escena 7 · La Vall del Ges i el Camí de Sant Pere ✅ (el nyerro 🛠)
 Al nord de Torelló: herba alta, i excursionistes i pescadors que et repten. I el primer dolent:
-- 🔄 **Ara**: un **Vigatà de la Boira**: «A Vic les llunes no se'ns trenquen. Les cuidem.» Quan el guanyes: «Ho deixarem
-  en empat tècnic. A Vic diré que plovia.»
-- 🛠 **Serà**: un **nyerro**: «Quiet aquí! Som els nyerros, de la Nyerra de tota la vida. Bé, de tota la vida des de
-  dimarts.» Quan el guanyes: «Això no ho expliquis als cadells, que en farien una cançó.»
+- 🛠 Un **nyerro**: «Quiet aquí! Som els nyerros, de la Nyerra de tota la vida. Bé, de tota la vida des de dimarts.»
+  Quan el guanyes: «Això consta en acta. Bé, constarà, quan trobi el paper.»
 
-### Escena 8 · Bellmunt ✅ (el cap i l'explicació 🔄)
-- 🔄 **Ara**: al santuari hi ha el **Tinent Soler-Soler**: «Aquest bocí estarà molt millor en una vitrina a Vic, amb una
-  placa i horari de visites.» Quan el guanyes, treuen la barrera del camí de Manlleu (`cami_manlleu`).
-- 🛠 **Serà**: el **Lloctinent Garriga**, dels nyerros (inventat): «Aquest bocí és dels nyerros. Ho diu aquest paper.
-  L'he escrit jo, però ho diu.» Quan el guanyes: «Retirada! I traieu la barrera del camí de Manlleu, que si no els
-  cadells diran que la vam posar malament.» (`cami_manlleu`)
-
-La **Rosa**, la guarda del santuari, et vol provar. Després et fa mirar per la finestra i et dona el **mapa d'Osona**
-(`mapa`).
-- 🔄 **Ara**: «Allò blanc, a baix, és la boira de la Plana. I al mig, Vic.» / «Els de la Colla de la Boira volen tots
-  els bocins per fer-se una lluna només per a ells.»
-- 🛠 **Serà**: «Allò blanc, a baix, és la boira de la Plana. A dalt, als turons, els nyerros. A baix, a la Plana, els
-  cadells. Fa quatre-cents anys que no s'aguanten.» / «Tots dos volen els bocins per manar a Osona. I mentrestant,
-  mira el Ter: cada dia baixa més prim.»
+### Escena 8 · Bellmunt ✅ (el lloctinent i l'explicació 🛠)
+- 🛠 Al santuari, el **Lloctinent Garriga**: «Aquest bocí és dels nyerros. Ho diu aquest paper. L'he escrit jo, però ho
+  diu.» Quan el guanyes: «Retirada! I traieu la barrera del camí de Manlleu, que la Capitana vol passar per baixar a
+  la Plana.» (`cami_manlleu`)
+- La **Rosa**, la guarda del santuari, et vol provar. Després et fa mirar per la finestra i et dona el **mapa d'Osona**
+  (`mapa`).
+  - 🛠 «Allò blanc, a baix, és la boira de la Plana. I aquí dalt, fins ara, els nyerros.» / «Diuen que són hereus dels
+    nyerros de fa quatre-cents anys, i que per això Osona és seva. Volen tots els bocins per manar a tota la comarca.
+    I mentrestant, mira el Ter: cada dia baixa més prim.»
 
 ---
 
@@ -145,8 +136,8 @@ seques). La gent dels pobles en parla («a Manlleu no l'havíem vist mai així»
 - **Llucià**: «Bona tarda i benvinguts al programa! …Ai, no, que això no és la tele.» / «El primer bocí de lluna el
   tinc jo. Vinga, que el públic espera!»
 - **Després**: «A Manlleu sempre hi ha vent… i bon humor.» La sala següent és a Roda, Ter avall.
-- 🔄 **Al Passeig del Ter**: ara hi ha dos Vigatans de la Boira. 🛠 Seran dos **cadells**: «Som els cadells. Els nyerros
-  diuen que mosseguem. Només quan cal.»
+- 🛠 **Al Passeig del Ter**, dos nyerros vigilen el riu: «Aquesta resclosa, segons el nostre paper, és nyerra. L'aigua,
+  també. I aquell ànec, de moment, en estudi.»
 
 ### 2 · Roda de Ter, La Blava · Mestre Miquel Martí i Pol (Normal) → `boci2` ✅
 - **El poble**: s'hi entra pel pont vell. Tercer combat amb la **Laia**: «Fa una hora que t'espero. Bé, cinc minuts,
@@ -154,7 +145,7 @@ seques). La gent dels pobles en parla («a Manlleu no l'havíem vist mai així»
 - **Miquel**: hi va entrar a treballar als catorze anys. «Entre teler i teler hi cabien paraules. I les paraules, com
   el Ter, troben el camí a poc a poc.» / «Guanya'l amb calma: les presses no han escrit mai res de bo.» (No cita cap
   poema.)
-- 🔄 Al Camí de Roda i al costat del CAP, ara hi ha Vigatans. 🛠 Seran cadells.
+- 🛠 Al Camí de Roda i al costat del CAP, nyerros.
 
 ### 3 · Folgueroles, la Casa Museu · Mestre Jacint Verdaguer (Roca) → `boci3` ✅
 - **Jacint**: «Aquí hi vaig néixer, l'any 1845, i d'aquests camps i d'aquestes fonts en vaig fer versos.» / «Les
@@ -176,41 +167,34 @@ seques). La gent dels pobles en parla («a Manlleu no l'havíem vist mai així»
 
 ### 6 · Seva, la Sala de la Boira · Mestra Laia Sanz (Gel, la boira) → `boci6` ✅
 - **El camí**: el Camí de Seva, de Taradell cap a ponent, entre alzines i pins.
-  - 🔄 Ara hi ha un Vigatà que diu que la boira «la fem a Vic; aquí només la tenim en dipòsit».
-  - 🛠 Serà un nyerro: «La boira? Els cadells diuen que és seva. Nosaltres diem que la boira no és de ningú… però que,
-    si fos d'algú, seria nostra.»
+  - 🛠 Un nyerro: «La boira? La boira no és de ningú… però, si fos d'algú, seria nostra. Ja ho estem mirant.»
 - **El poble**: quart combat amb la **Laia**: «La mestra d'aquí és la Laia Sanz! Tenim el mateix nom. Ella fa trial i
   el Dakar; jo, de moment, et guanyo a tu.» I després: «Demana-li una foto signada, que jo no m'hi atreveixo.»
 - **Laia Sanz**: «Al trial i al Dakar he après una cosa: quan no veus el camí, mira on poses la roda.» / «L'hauràs de
   guanyar sense posar el peu a terra!»
 - **Després**: «Ara, cap a Vic.»
-  - 🔄 Ara afegeix: «Diuen que allà la boira la volen tancar en una vitrina.»
-  - 🛠 Serà: «Diuen que els cadells hi manen, als carrers. Tu, com a la boira: mira on poses el peu.»
+  - 🛠 Afegeix: «Diuen que els nyerros hi han baixat i que vigilen els camins. Tu, com a la boira: mira on poses el
+    peu.»
 
-### 7 · Vic, La Central · El cap de colla dels Sagals d'Osona (Roca) → `boci7` ✅ (els dolents 🔄)
+### 7 · Vic, La Central · El cap de colla dels Sagals d'Osona (Roca) → `boci7` ✅ (els nyerros 🛠)
 - **Com s'hi arriba**: la primera vegada, només per Folgueroles, pel Camí de la Plana. Els camins de Manlleu i de Roda
-  els tallen fins que tens aquest bocí. 🔄 Ara els tallen els Vigatans. 🛠 Seran els cadells: «Per aquí no, que és
-  territori cadell. Per Folgueroles, que és més bonic.»
-- **La ciutat**: 🔄 ara és plena de Vigatans de la Boira. 🛠 Hi haurà cadells pels carrers, i algun nyerro d'amagat que
-  ho espia tot.
-- **La Pilarín Bayés**, al Passeig:
-  - 🔄 Ara: «No tots els vigatans som com els de la Colla de la Boira, eh?»
-  - 🛠 Serà: «Hola, maco! Tu deus ser qui va pescar la lluna. Doncs a mi em sembla molt bonic, això de voler la lluna.»
-    / «Els nyerros i els cadells? Els he dibuixat a tots. Amb els ulls ben rodons, no fan tanta por.»
+  els tallen fins que tens aquest bocí.
+  - 🛠 Els tallen nyerros: «Per aquí no: segons el paper, aquest camí és tancat. Per Folgueroles, que és més bonic.»
+- 🛠 **La ciutat**: hi ha nyerros pels carrers, que miren la catedral amb ganes d'apuntar-la al paper.
+- **La Pilarín Bayés**, al Passeig: «Hola, maco! Tu deus ser qui va pescar la lluna. Doncs a mi em sembla molt bonic,
+  això de voler la lluna.»
+  - 🛠 Afegeix: «Els nyerros? Els he dibuixat a tots. Amb els ulls ben rodons, no fan tanta por.»
 - **El cap de colla**: «Aquí fem castells: força, equilibri, valor i seny. Un castell aguanta si cadascú fa la seva
   feina. Les teves criatures, igual.» Només hi combat qui porta sis bocins.
 - **Després**: «Carregat i descarregat!» / «Ara et queda l'últim, a Torelló, a la Sala del Ter.»
 
-### 8 · Torelló, la Sala del Ter · Mestre Segimon Serrallonga (Aigua) → `boci8` ✅ (el final del diàleg 🔄)
+### 8 · Torelló, la Sala del Ter · Mestre Segimon Serrallonga (Aigua) → `boci8` ✅ (el final del diàleg 🛠)
 - **La sala**: s'obre quan portes set bocins (`set_bocins`); abans, l'aprenent Marc.
 - **Segimon**: «Tota la vida he traduït poetes. I sé que, a vegades, el que importa no és la paraula, sinó el que vol
   dir.» / «Tu vas voler pescar la lluna. Doncs ara veurem si saps tornar-la a fer sencera!»
 - **Després**: «Amb aquest, ja els tens tots vuit.»
-  - 🔄 Ara: «Ara, la lliga: el Consell del Meandre, a Sant Pere de Casserres. Ves a Roda i agafa el camí de llevant,
-    vora el Ter.»
-  - 🛠 Serà: «Però mira el Ter: mai no l'havia vist tan prim. Diuen que els nyerros i els cadells, per primer cop en
-    quatre-cents anys, han fet treva, i s'han tancat junts al pantà de Sau. Ves a Roda, agafa el camí de llevant, i
-    abans de la lliga, baixa fins a Sau.»
+  - 🛠 «Però mira el Ter: mai no l'havia vist tan prim. Diuen que la Capitana dels nyerros s'ha tancat al pantà de
+    Sau i hi ha tancat les comportes. Ves a Roda, agafa el camí de llevant, i abans de la lliga, baixa fins a Sau.»
 
 ---
 
@@ -224,20 +208,20 @@ Pel Camí del Meandre (✅, vegeu l'Acte IV) arribes a Sant Pere de Casserres, p
 peus. Vés a Sau, aquí avall, i mira què hi passa.» (El Consell s'obrirà amb la marca `sau`.)
 
 ### Escena 2 · El Camí de Sau 🛠
-Un camí nou, de Casserres cap a llevant, per la llera del Ter mig seca: graves, còdols i bassals. Hi ha bandolers dels
-dos bàndols, que fan guàrdia junts però no paren de discutir. Per exemple, un cadell: «Jo vigilo la dreta.» Un nyerro:
-«La dreta és meva. Tu vigila l'esquerra.» El cadell: «L'esquerra des d'on? Des d'aquí o des d'allà?»
+Un camí nou, de Casserres cap a llevant, per la llera del Ter mig seca: graves, còdols i bassals. Hi ha nyerros fent
+guàrdia, que no s'acaben de posar d'acord. Per exemple: «Jo vigilo la dreta.» / «La dreta és meva. Tu vigila
+l'esquerra.» / «L'esquerra des d'on? Des d'aquí o des d'allà?» / «Mira-ho al paper.»
 
 ### Escena 3 · El pantà de Sau 🛠
 - **El lloc**: el pantà és mig buit. Al mig, al descobert, hi ha el campanar de Sant Romà de Sau, el del poble que va
   quedar sota l'aigua. S'hi pot baixar caminant per sobre el fang sec. A la presa, les comportes són tancades.
-- **Els dos caps**: la **Capitana Elisenda** (nyerros) i el **Capità Bartomeu** (cadells).
+- **El Lloctinent Garriga** et barra el pas a la presa (segon combat amb ell): «Aquí no hi pots passar. No ho diu cap
+  paper, però ho dic jo.»
+- **La Capitana Elisenda**, a les comportes:
   - «Hem tancat les comportes. Qui té l'aigua, mana a la Plana. I qui té els bocins, mana a la lluna.»
-  - Discuteixen per qui combat primer. Elisenda: «Primer jo, que hi vam arribar abans.» Bartomeu: «Abans? Nosaltres hi
-    érem el 1600!»
-  - Dos combats seguits, un amb cadascun.
-- **Quan els guanyes**: obres les comportes i l'aigua torna a baixar cap al Ter (`sau`). La treva s'acaba al moment.
-  «Ha estat culpa teva.» «Teva!» I fugen cadascun per una banda.
+  - «Els nyerros ja manàvem fa quatre-cents anys. Només tornem a posar les coses al seu lloc. Dona'm els bocins.»
+- **Quan la guanyes**: obres les comportes i l'aigua torna a baixar cap al Ter (`sau`). La Capitana marxa digna:
+  «Això no s'acaba aquí. Bé, potser sí. Ho haig de consultar.»
 
 ### Escena 4 · El Terdrac 🛠
 - L'aigua comença a pujar al voltant del campanar, i del fons en surt el **Terdrac**, l'esperit del Ter. Sense lluna i
@@ -274,7 +258,8 @@ dos bàndols, que fan guàrdia junts però no paren de discutir. Per exemple, un
 ### Escena 3 · Les cinc sales ✅
 1. **L'Abat Oliba** (Gel i Aigua), la Sala de la Treva: «Fa mil anys vaig proposar la Pau i Treva: uns dies de la
    setmana, ningú no es podia barallar. Avui, però, no és un d'aquells dies. Treva acabada!»
-   - 🛠 Pot afegir: «Ja m'he assabentat que els nyerros i els cadells han fet treva. Ha durat poc, oi? Com la meva.»
+   - 🛠 Pot afegir: «Ja m'he assabentat del que has fet a Sau. Als nyerros, en el meu temps, els hauria fet signar una
+     treva. Tu ho has arreglat d'una altra manera.»
 2. **En Pep Sala** (Llamp), la Sala del Llamp: «Música, guitarra i un grup que es deia com el pantà d'aquí al costat.
    Aquí combatem amb llamps: amplificadors a tot volum. Tapa't les orelles!»
 3. **En Jaume Balmes** (Psíquic), la Sala del Criteri: «Vaig escriure un llibre sobre com pensar bé: El Criteri.
@@ -292,7 +277,7 @@ vila t'espera.») ✅
 
 ---
 
-## Acte V · El final, a Torelló ✅ (l'epíleg 🔄)
+## Acte V · El final, a Torelló ✅ (dues frases de l'epíleg 🛠)
 
 ### Escena 1 · La vora del Ter ✅
 És la nit de la Festa Major i tot Torelló ha baixat al riu: garlandes de llums, les cases i el campanar de Sant Feliu
@@ -319,16 +304,14 @@ i la pots capturar.
 - En tots dos casos, «la lluna brilla més que mai» (`plenilunia`).
 - Si fuges o perds, hi pots tornar parlant amb en Segimon.
 
-### Escena 4 · Epíleg ✅ (dues frases 🔄)
+### Escena 4 · Epíleg ✅ (dues frases 🛠)
 Tu i la Laia, a la riba, mirant la lluna sencera:
 1. «La lluna torna a brillar sobre Osona, sencera. A Torelló, a Manlleu, a Roda, a Vic i a tots els pobles, la gent
    surt al carrer a mirar-la.»
-   - 🔄 Ara acaba: «Els Vigatans de la Boira, fins i tot, tanquen el paraigua.»
-   - 🛠 Serà: «Al pantà de Sau, l'aigua torna a tapar el campanar de Sant Romà fins a la punta.»
-2. 🔄 Ara: «A Vic diuen que la lluna es veu més bé des de la Plaça Major. A Torelló, que des del gorg. Fan les paus…
-   més o menys.»
-   - 🛠 Serà: «Els nyerros diuen que la lluna es veu més bé des de la muntanya. Els cadells, que des de la Plana. Fan
-     les paus… més o menys.»
+   - 🛠 Acaba: «Al pantà de Sau, l'aigua torna a tapar el campanar de Sant Romà fins a la punta.»
+2. ✅ «A Vic diuen que la lluna es veu més bé des de la Plaça Major. A Torelló, que des del gorg. Fan les paus… més o
+   menys.»
+   - 🛠 Afegeix: «I els nyerros diuen que la lluna sencera va ser idea seva. Ningú no se'ls creu, però els deixen dir.»
 3. «I diuen que, des d'aquella nit, quan a algú de Torelló li diuen pescallunes, ja no s'enfada: somriu.»
 4. **FI.** «Pescallunes, una història d'Osona. Gràcies per jugar!» (`fi`)
 
@@ -339,19 +322,18 @@ calen traduir: aquesta n'és una.» ✅
 
 ## Què falta per fer
 
-**Els nyerros i els cadells, en lloc dels Vigatans** 🛠
-- [ ] Canviar tots els Vigatans de la Boira, on són ara:
-  - pels nyerros: la Vall del Ges, el Camí de Sant Pere, Bellmunt i el Camí de Seva;
-  - pels cadells: el Camí de Roda, Manlleu, Roda i Vic, també els que tallen els camins de Vic.
-- [ ] El Tinent Soler-Soler passa a ser el Lloctinent Garriga, dels nyerros.
-- [ ] Un aspecte per a cada bàndol, perquè es reconeguin de lluny (colors, mocador, barret).
+**Els nyerros, en lloc dels Vigatans de la Boira** 🛠
+- [ ] Canviar tots els Vigatans de la Boira per nyerros, on són ara: la Vall del Ges, el Camí de Sant Pere, Bellmunt,
+  el Camí de Roda, Manlleu, Roda, el Camí de Seva i Vic, també els que tallen els camins de Vic.
+- [ ] El Tinent Soler-Soler passa a ser el Lloctinent Garriga.
+- [ ] Un aspecte propi dels nyerros, perquè es reconeguin de lluny (colors, mocador).
 - [ ] Canviar les frases que parlen de la Colla de la Boira: el director, la Rosa, la Laia Sanz, la Pilarín, els
-  cartells dels camins tancats i l'epíleg.
+  cartells dels camins tancats i l'epíleg (avui hi diu «Els Vigatans de la Boira, fins i tot, tanquen el paraigua»).
 
 **El Ter i Sau** 🛠
 - [ ] El Ter cada cop més prim al llarg del viatge: graves a la vista i rescloses seques.
 - [ ] El Camí de Sau i el pantà, amb el campanar de Sant Romà i la presa.
-- [ ] Els dos caps (Capitana Elisenda i Capità Bartomeu) i els bandolers del camí.
+- [ ] La Capitana Elisenda i el Lloctinent Garriga a la presa, i els nyerros del camí.
 - [ ] La marca `sau`: Casserres tancat fins llavors, i el Segimon que t'hi envia.
 - [ ] El Terdrac al campanar.
 - [ ] L'epíleg amb Sau ple.
