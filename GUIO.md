@@ -325,6 +325,31 @@ calen traduir: aquesta n'és una.» ✅
 
 ---
 
+## El postgame ✅
+
+### L'endemà, a casa
+Després dels crèdits, et despertes a casa (`fi`). El pare o la mare: «Bon dia! Ahir vas tornar tan tard de la vora del
+Ter que t'has adormit amb la roba posada.» / «Tota la vila parla de tu: la lluna, sencera! La Laia diu que ella també
+hi era. Que consti.» I t'explica el que ha dit en Segimon: hi ha criatures noves per Osona, i el Consell et vol tornar
+a veure.
+
+### Les llegendàries
+Es veuen al mapa. Si hi parles, combat, i es poden capturar. Només se'n van si les captures: si fuges, perds o les
+derrotes, hi tornen a ser.
+- La **Plenilúnia**: si no la vas capturar, torna a baixar al Gorg del Saule. Mira el reflex de la lluna i hi és
+  (nivell 55).
+- El **Terdrac**, al campanar de Sant Romà de Sau (nivell 50), si encara no el tens.
+- La **Boirareina** (Gel i Psíquic), la gran boira de la Plana, al Camí de la Plana (nivell 60).
+- El **Cinglerei** (Roca i Volador), baixat dels Cingles de Tavertet, a les roques de Bellmunt (nivell 60).
+- El **Guillerdrac** (Planta i Drac), entre els castanyers del Camí de Viladrau (nivell 60).
+- L'**Ausona** (Acer i Psíquic), l'origen de Vic, entre les columnes del Temple Romà (nivell 62).
+
+### La revenja del Consell del Meandre
+A Casserres, cada membre del Consell et torna a reptar, catorze nivells més amunt («Ara que la lluna és sencera, el
+Consell es torna a reunir. I aquesta vegada no ens guardem res»). Es pot guanyar un cop cadascun (`revenja:<qui>`).
+
+---
+
 ## Què falta per fer
 
 Tot el que s'havia decidit ja és al joc (4/12/2026):
@@ -338,10 +363,5 @@ Tot el que s'havia decidit ja és al joc (4/12/2026):
 - [x] L'epíleg amb Sau ple.
 
 **Altres idees, sense decidir**
-- Les altres llegendàries que ja són al quadern però no surten enlloc:
-  - la Boirareina (Gel i Psíquic, la gran boira de la Plana);
-  - el Cinglerei (Roca i Volador, els Cingles de Tavertet i Rupit);
-  - el Guillerdrac (Planta i Drac, les Guilleries i el Montseny);
-  - l'Ausona (Acer i Psíquic, l'origen de Vic).
 - En Quimi Portet: una missió musical en un racó de Vic.
 - ~~La Boirassa i el campanar de Vic~~: era de la Colla de la Boira. Queda descartat amb el canvi de dolents.
