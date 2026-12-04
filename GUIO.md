@@ -350,6 +350,55 @@ Consell es torna a reunir. I aquesta vegada no ens guardem res»). Es pot guanya
 
 ---
 
+## Spin-off · L'escolà de Rocaprevera (proposta, encara no és al joc)
+
+Basat en un fet real: a l'estiu del 2022, uns lladres es van endur del santuari de Rocaprevera, a Torelló, l'escolanet
+de les almoines, una talla de fusta de més d'un metre amb una urna per a les almoines que fa companyia a la Mare de Déu
+al cambril, darrere l'altar. Abans ja havien rebentat diverses vegades els lampadaris per endur-se'n els diners. Un mes
+després, la figura va aparèixer a l'antiga fàbrica de Can Tarrés, una mica malmesa. A l'Aplec de Rocaprevera ho van
+celebrar, però també els feia ràbia. A finals dels anys seixanta ja havia desaparegut uns dies per una broma.
+(Font: El 9 Nou, 17/8/2022.)
+
+Al joc és una història curta del postgame (`fi`), tota a Torelló.
+
+### On és
+- Un mapa nou, `rocaprevera`: un turó per sobre de la vila, amb un camí de pujada amb esglaons, pins i roca, i el
+  santuari a dalt. És un lloc elevat: des de dalt es veuen els teulats de Torelló i el Ter.
+- L'entrada surt de Torelló, en un costat de la vila que encara no té sortida. Per exemple, pel sud-oest, prop de
+  l'estació.
+- A dins del santuari hi ha l'altar i el cambril de la Mare de Déu, darrere i més amunt. Al costat, l'escolà amb
+  l'urna. No s'hi pot fer res de més: és un lloc de pas, tranquil.
+
+### Escena 1 · El cambril buit
+A la plaça de Torelló, algú de l'Aplec t'atura: «Has pujat a Rocaprevera, últimament? Ens han pres l'escolà. El de les
+almoines, el de fusta.» A dalt, el cambril té un forat al costat de la Mare de Déu. Un avi que puja cada dia: «A finals
+dels seixanta ja va desaparèixer uns dies, per una broma. Aquella vegada va tornar. Aquesta, no ho sé.» Les càmeres que
+havien comprat encara eren a la capsa.
+
+### Escena 2 · Can Tarrés
+Una pista (unes estelles de fusta pel camí, o algú que ha vist una furgoneta) et porta a l'antiga fàbrica de Can
+Tarrés: un mapa nou, una nau buida amb màquines velles. Hi ha dos o tres lladres d'almoines (entrenadors sense nom, que
+no són ningú real). Quan els guanyes, fugen, i darrere una màquina hi ha l'escolà, amb un cop al nas.
+
+### Escena 3 · Tornar-lo a lloc
+El tornes a pujar a Rocaprevera i el poses al cambril (`escola_rocaprevera`). La de l'Aplec: «Entre felicitat i
+ràbia, estem. Però ja és a casa.» Aquella nit, si hi tornes, l'urna brilla una mica…
+
+### La criatura: l'Almoiner
+- Llegendària del postgame, número 102, nivell 60. Planta (és de fusta) i Fada (vetlla el santuari). El nom ve de les
+  almoines: res de diminutius.
+- Té forma d'escolà de fusta, amb l'urna al pit i una espelma de llum a les mans. Sobretot defensa.
+- Apareix al santuari, al costat del cambril, després de tornar l'escolà (`onlyIf escola_rocaprevera`, `unless
+  almoiner`). Com les altres: si fuges, perds o la derrotes, hi torna a ser.
+- Quan l'has capturada, el santuari torna a ser tranquil, i l'escolà de fusta segueix al seu lloc.
+
+### Per decidir
+- El nom de la criatura (Almoiner és una proposta) i els tipus.
+- Per on s'entra a Rocaprevera des de Torelló.
+- Si fa falta el mapa de Can Tarrés o n'hi ha prou amb un racó de Torelló.
+
+---
+
 ## Què falta per fer
 
 Tot el que s'havia decidit ja és al joc (4/12/2026):
