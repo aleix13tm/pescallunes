@@ -363,7 +363,7 @@ Al joc és una història curta del postgame (`fi`), tota a Torelló.
 
 ### On és
 - **Rocaprevera** (`rocaprevera`): un turó per sobre de la vila, amb pins, roca i una creu, i el santuari a dalt. Hi
-  puges des de l'oest de Torelló, al costat del camí del gorg. Al rètol: des de dalt es veuen els teulats de Torelló i
+  puges per un camí propi que surt de la Plaça Vella de Torelló cap a ponent, amb un rètol. Al rètol: des de dalt es veuen els teulats de Torelló i
   el Ter. S'hi pot pujar sempre; la història només comença després del final.
 - **El santuari** (`santuari_rocaprevera`): l'altar i, darrere i més amunt, el cambril amb la Mare de Déu i l'escolanet.
   Un avi hi puja cada dia.
@@ -371,6 +371,9 @@ Al joc és una història curta del postgame (`fi`), tota a Torelló.
   la porta oberta i un rètol.
 
 ### Escena 1 · L'han robat
+Un cop acabada la història (`fi`), l'escolanet ja no és al cambril: ho pots saber per la Montse o per l'avi del santuari,
+que també t'envia a Can Tarrés. El cambril és darrere l'altar, entre dues cortines.
+
 A la plaça, la **Montse**, de l'Aplec de Rocaprevera: «Ens han pres l'escolanet del santuari. El de les almoines, el
 de fusta.» Va passar a migdia, quan el mossèn havia baixat (`escola_robat`). A dalt, el cambril té un forat al costat de
 la Mare de Déu, i l'avi: «A finals dels seixanta ja va desaparèixer uns dies, per una broma, i aquella vegada va tornar.
