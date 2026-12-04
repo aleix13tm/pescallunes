@@ -74,14 +74,14 @@ Valors base: vida / atac / defensa / velocitat.
 | 066 | <img src="img/066.png" width="96" alt="Bramabou"> | **Bramabou** | Normal / Acer | Bou. El Mercat del Ram i la força del camp. | Evoluciona de Esquellot (nivell 25) | 73/63/77/53 |
 | 067 | <img src="img/067.png" width="96" alt="Formatget"> | **Formatget** | Normal / Fada | Ratolí. Formatges artesans d'Osona. | Evoluciona a Mató al nivell 25 | 56/46/50/52 |
 | 068 | <img src="img/068.png" width="96" alt="Mató"> | **Mató** | Fada | Ratolí / liró. Mató fresc i postres de masia. | Evoluciona de Formatget (nivell 25) | 63/63/67/69 |
-| 069 | <img src="img/069.png" width="96" alt="Pa de pessic"> | **Pa de pessic** | Fada / Volador | Colom. El pa de pessic de Vic. | — | 58/58/62/78 |
+| 069 | <img src="img/069.png" width="96" alt="Pessicol"> | **Pessicol** | Fada / Volador | Colom. El pa de pessic de Vic. | — | 58/58/62/78 |
 | 070 | <img src="img/070.png" width="96" alt="Sínia"> | **Sínia** | Terra | Ruc jove. Fa voltes a la sínia dels horts de la vora del Ter. | Evoluciona a Moliner al nivell 25 | 52/46/54/46 |
 | 071 | <img src="img/071.png" width="96" alt="Moliner"> | **Moliner** | Terra / Lluitador | Ruc / cavall. Molins fariners del Ter i el Ges. | Evoluciona de Sínia (nivell 25) | 69/75/71/63 |
 | 072 | <img src="img/072.png" width="96" alt="Teixidor"> | **Teixidor** | Insecte / Acer | Aranya. Colònies tèxtils del Ter. | Evoluciona a Teler al nivell 25 | 52/46/66/36 |
 | 073 | <img src="img/073.png" width="96" alt="Teler"> | **Teler** | Acer / Elèctric | Aranya. Telers mecànics i vapor. | Evoluciona de Teixidor (nivell 25) | 63/63/77/67 |
 | 074 | <img src="img/074.png" width="96" alt="Pellisser"> | **Pellisser** | Aigua / Normal | Visó. Adoberies històriques de Vic. | Evoluciona a Adober al nivell 25 | 66/46/46/46 |
 | 075 | <img src="img/075.png" width="96" alt="Adober"> | **Adober** | Aigua / Terra | Castor. El treball del cuir i el riu Méder. | Evoluciona de Pellisser (nivell 25) | 79/63/71/63 |
-| 076 | <img src="img/076.png" width="96" alt="Gos d'atura"> | **Gos d'atura** | Normal / Lluitador | Gos d'atura. Pasturatge de ramats al Lluçanès. | — | 68/70/58/58 |
+| 076 | <img src="img/076.png" width="96" alt="Aturaire"> | **Aturaire** | Normal / Lluitador | Gos d'atura. Pasturatge de ramats al Lluçanès. | — | 68/70/58/58 |
 | 077 | <img src="img/077.png" width="96" alt="Ovellana"> | **Ovellana** | Normal / Planta | Ovella. Ramats de muntanya i llana. | — | 74/58/64/58 |
 | 078 | <img src="img/078.png" width="96" alt="Galliner"> | **Galliner** | Volador / Lluitador | Gall. El mercat setmanal de la plaça Major. | — | 58/70/58/72 |
 | 079 | <img src="img/079.png" width="96" alt="Trinxat"> | **Trinxat** | Planta / Foc | Porquet / talp. Col d'hivern i patata de muntanya. | — | 64/66/64/64 |
