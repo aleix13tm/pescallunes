@@ -11,8 +11,8 @@ de la partida (`flag`) que obre cada pas.
 | Qui | Què hi fa |
 |---|---|
 | **Tu**, l'aprenent del molí | Tornes de la vila la vigília de la Festa Major de Torelló i vols pescar la lluna. Al joc et diuen «pescallunes». |
-| **La Ció**, la molinera | Et deixa el cove, t'explica què ha passat i t'ensenya a caçar criatures. Repeteix el que deia la seva àvia: les il·lusions també ajuden a viure. |
-| **La mare** | A casa, a Torelló. Et cura les criatures. |
+| **La Roser**, la molinera | Et deixa el cove, t'explica què ha passat i t'ensenya a caçar criatures. Repeteix el que deia la seva àvia: les il·lusions també ajuden a viure. |
+| **La teva família** | A casa, a Torelló, sempre dues persones. A cada partida, a l'atzar, és una mare i un pare, dos pares o dues mares. Una et cura les criatures, i l'altra et diu que tornis per sopar. |
 | **La Laia**, la rival | La tafanera de la llegenda: et veu pescar la lluna i se'n riu. Et repta sis vegades al llarg del viatge i, a poc a poc, es fa amiga teva. És fan de la Laia Sanz perquè tenen el mateix nom. |
 | **El director del Museu de la Torneria** | Et dona el Quadern de criatures i la missió. |
 | **Els Vigatans de la Boira** (la Colla de la Boira) | Els dolents, de broma: barret, paraigua, el «vostè» i aires de capital. Volen tots els bocins per fer-se una lluna només per a ells a la Plaça Major de Vic, «amb horari de visites». |
@@ -57,7 +57,7 @@ Comences al camí del gorg, tornant de la vila. Al gorg, la lluna plena es refle
 alguna cosa per pescar-la… Al molí hi ha un cove ben gran.»
 
 ### Escena 2 · El molí
-**Ció**: «Ja ets aquí? Fa estona que t'esperem al molí!» / «Com? Que vols el cove gran? Per pescar… la lluna?! Ai, tu
+**Roser**: «Ja ets aquí? Fa estona que t'esperem al molí!» / «Com? Que vols el cove gran? Per pescar… la lluna?! Ai, tu
 i les teves il·lusions.» Et deixa el cove (`cove`).
 
 ### Escena 3 · Pescar la lluna
@@ -73,8 +73,8 @@ La **Laia** t'ha vist des de la riba, com el noi que reia a la llegenda: «Ei, p
 guanya la teva i et repta (primer combat). Guanyis o perdis, marxa corrent cap a Torelló: «Tothom sabrà que vas voler
 pescar la lluna!» (`laia`). Mires el cel: a la lluna li falta un tros.
 
-### Escena 5 · La Ció ho explica
-**Ció**: «Així que has pescat la lluna… i s'ha trencat en vuit bocins!» / «La meva àvia deia que les il·lusions també
+### Escena 5 · La Roser ho explica
+**Roser**: «Així que has pescat la lluna… i s'ha trencat en vuit bocins!» / «La meva àvia deia que les il·lusions també
 ajuden a viure. Però ara la feina és teva, pescallunes: has de recuperar els vuit bocins i tornar a fer sencera la
 lluna.» A cada poble hi ha un mestre que en guarda un. T'ensenya a caçar: una criatura petita que ronda pel molí, per
 provar-ho. Et dona 5 lluneres i 3 poms de farigola, i t'envia a Torelló, al Museu de la Torneria (`regal`).
