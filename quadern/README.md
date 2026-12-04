@@ -1,6 +1,6 @@
 # El quadern de criatures
 
-La pokedex de **Pescallunes**: les 102 criatures d'Osona, amb el dibuix del joc, el tipus, què són i on viuen, i com evolucionen. Al joc, el quadern te'l dona el director del Museu de la Torneria de Torelló.
+La pokedex de **Pescallunes**: les 103 criatures d'Osona, amb el dibuix del joc, el tipus, què són i on viuen, i com evolucionen. Al joc, el quadern te'l dona el director del Museu de la Torneria de Torelló.
 
 Valors base: vida / atac / defensa / velocitat.
 
@@ -14,7 +14,7 @@ Valors base: vida / atac / defensa / velocitat.
 | 006 | <img src="img/006.png" width="96" alt="Calderó"> | **Calderó** | Foc / Acer | Guineu / llop. Calor seca d'estiu i foc de masia. | Evoluciona de Fornall (nivell 32) | 82/90/96/78 |
 | 007 | <img src="img/007.png" width="96" alt="Gorguet"> | **Gorguet** | Aigua | Llúdriga. Gorgs i rieres netes del Ges. | Evoluciona a Teraguai al nivell 16 | 56/46/46/46 |
 | 008 | <img src="img/008.png" width="96" alt="Teraguai"> | **Teraguai** | Aigua | Llúdriga. Curs del riu Ter i rescloses. | Evoluciona de Gorguet (nivell 16). Evoluciona a Saltant al nivell 32 | 73/63/63/63 |
-| 009 | <img src="img/009.png" width="96" alt="Saltant"> | **Saltant** | Aigua / Lluitador | Llúdriga / foca fluvial. Saltants d'aigua i molins del Collsacabra. | Evoluciona de Teraguai (nivell 32) | 92/94/82/82 |
+| 009 | <img src="img/009.png" width="96" alt="Saltant"> | **Saltant** | Aigua / Lluita | Llúdriga / foca fluvial. Saltants d'aigua i molins del Collsacabra. | Evoluciona de Teraguai (nivell 32) | 92/94/82/82 |
 | 010 | <img src="img/010.png" width="96" alt="Garrapany"> | **Garrapany** | Insecte / Terra | Escarabat. Camps de cereals i rostolls. | Evoluciona a Rostolló al nivell 18 | 58/46/60/46 |
 | 011 | <img src="img/011.png" width="96" alt="Rostolló"> | **Rostolló** | Insecte / Acer | Escarabat banyut. Segar i batre a la Plana de Vic. | Evoluciona de Garrapany (nivell 18) | 69/63/83/53 |
 | 012 | <img src="img/012.png" width="96" alt="Pardaló"> | **Pardaló** | Normal / Volador | Pardal. Teulades i places de poble. | Evoluciona a Estornellat al nivell 18 | 56/46/46/60 |
@@ -35,7 +35,7 @@ Valors base: vida / atac / defensa / velocitat.
 | 027 | <img src="img/027.png" width="96" alt="Gebre"> | **Gebre** | Gel | Ermini. Gebrada blanca als camps de matinada. | Evoluciona a Glaçó al nivell 26 | 46/46/50/52 |
 | 028 | <img src="img/028.png" width="96" alt="Glaçó"> | **Glaçó** | Gel / Normal | Ermini. Fred d'inversió tèrmica a la vall. | Evoluciona de Gebre (nivell 26) | 73/63/67/69 |
 | 029 | <img src="img/029.png" width="96" alt="Cingler"> | **Cingler** | Roca | Cabra salvatge. Cingles de Tavertet i el Morro de l'Abella. | Evoluciona a Cingleroc al nivell 26 | 46/46/60/36 |
-| 030 | <img src="img/030.png" width="96" alt="Cingleroc"> | **Cingleroc** | Roca / Lluitador | Isard / cabra. Parets verticals del Collsacabra. | Evoluciona de Cingler (nivell 26) | 63/75/77/53 |
+| 030 | <img src="img/030.png" width="96" alt="Cingleroc"> | **Cingleroc** | Roca / Lluita | Isard / cabra. Parets verticals del Collsacabra. | Evoluciona de Cingler (nivell 26) | 63/75/77/53 |
 | 031 | <img src="img/031.png" width="96" alt="Voltorí"> | **Voltorí** | Volador / Roca | Voltor comú. Cingleres i corrents tèrmics. | Evoluciona a Trencalòs al nivell 26 | 46/46/60/50 |
 | 032 | <img src="img/032.png" width="96" alt="Trencalòs"> | **Trencalòs** | Volador / Acer | Trencalòs. Cims de Cabrera i el Puigsacalm. | Evoluciona de Voltorí (nivell 26) | 63/63/77/67 |
 | 033 | <img src="img/033.png" width="96" alt="Pedregam"> | **Pedregam** | Roca / Terra | Gripau / tortuga. Tarteres i pedra vermella de Sau. | Evoluciona a Còdol al nivell 26 | 52/46/68/36 |
@@ -67,23 +67,23 @@ Valors base: vida / atac / defensa / velocitat.
 | 059 | <img src="img/059.png" width="96" alt="Pol·len"> | **Pol·len** | Insecte / Psíquic | Arna. Flors d'obaga i nit de bosc. | — | 64/58/68/64 |
 | 060 | <img src="img/060.png" width="96" alt="Esbarzer"> | **Esbarzer** | Planta / Sinistre | Mustela. Bardisses denses i camins perduts. | — | 64/66/64/64 |
 | 061 | <img src="img/061.png" width="96" alt="Senglaró"> | **Senglaró** | Normal / Terra | Porc senglar. Boscos d'alzina i roure. | Evoluciona a Senglarot al nivell 24 | 62/46/54/46 |
-| 062 | <img src="img/062.png" width="96" alt="Senglarot"> | **Senglarot** | Terra / Lluitador | Porc senglar. La força bruta del bosc d'Osona. | Evoluciona de Senglaró (nivell 24) | 69/75/71/63 |
+| 062 | <img src="img/062.png" width="96" alt="Senglarot"> | **Senglarot** | Terra / Lluita | Porc senglar. La força bruta del bosc d'Osona. | Evoluciona de Senglaró (nivell 24) | 69/75/71/63 |
 | 063 | <img src="img/063.png" width="96" alt="Cauer"> | **Cauer** | Normal / Terra | Conill. Marges i camps de la Plana, ple de caus. | Evoluciona a Peuterra al nivell 25 | 62/46/54/46 |
-| 064 | <img src="img/064.png" width="96" alt="Peuterra"> | **Peuterra** | Terra / Lluitador | Conill. Quan pica de peu, tot el marge ho nota. | Evoluciona de Cauer (nivell 25) | 69/75/71/63 |
+| 064 | <img src="img/064.png" width="96" alt="Peuterra"> | **Peuterra** | Terra / Lluita | Conill. Quan pica de peu, tot el marge ho nota. | Evoluciona de Cauer (nivell 25) | 69/75/71/63 |
 | 065 | <img src="img/065.png" width="96" alt="Esquellot"> | **Esquellot** | Normal | Vedell. La ramaderia i la fira de Vic. | Evoluciona a Bramabou al nivell 25 | 56/46/46/46 |
 | 066 | <img src="img/066.png" width="96" alt="Bramabou"> | **Bramabou** | Normal / Acer | Bou. El Mercat del Ram i la força del camp. | Evoluciona de Esquellot (nivell 25) | 73/63/77/53 |
 | 067 | <img src="img/067.png" width="96" alt="Formatget"> | **Formatget** | Normal / Fada | Ratolí. Formatges artesans d'Osona. | Evoluciona a Mató al nivell 25 | 56/46/50/52 |
 | 068 | <img src="img/068.png" width="96" alt="Mató"> | **Mató** | Fada | Ratolí / liró. Mató fresc i postres de masia. | Evoluciona de Formatget (nivell 25) | 63/63/67/69 |
 | 069 | <img src="img/069.png" width="96" alt="Pessicol"> | **Pessicol** | Fada / Volador | Colom. El pa de pessic de Vic. | — | 58/58/62/78 |
 | 070 | <img src="img/070.png" width="96" alt="Sínia"> | **Sínia** | Terra | Ruc jove. Fa voltes a la sínia dels horts de la vora del Ter. | Evoluciona a Moliner al nivell 25 | 52/46/54/46 |
-| 071 | <img src="img/071.png" width="96" alt="Moliner"> | **Moliner** | Terra / Lluitador | Ruc / cavall. Molins fariners del Ter i el Ges. | Evoluciona de Sínia (nivell 25) | 69/75/71/63 |
+| 071 | <img src="img/071.png" width="96" alt="Moliner"> | **Moliner** | Terra / Lluita | Ruc / cavall. Molins fariners del Ter i el Ges. | Evoluciona de Sínia (nivell 25) | 69/75/71/63 |
 | 072 | <img src="img/072.png" width="96" alt="Teixidor"> | **Teixidor** | Insecte / Acer | Aranya. Colònies tèxtils del Ter. | Evoluciona a Teler al nivell 25 | 52/46/66/36 |
 | 073 | <img src="img/073.png" width="96" alt="Teler"> | **Teler** | Acer / Elèctric | Aranya. Telers mecànics i vapor. | Evoluciona de Teixidor (nivell 25) | 63/63/77/67 |
 | 074 | <img src="img/074.png" width="96" alt="Pellisser"> | **Pellisser** | Aigua / Normal | Visó. Adoberies històriques de Vic. | Evoluciona a Adober al nivell 25 | 66/46/46/46 |
 | 075 | <img src="img/075.png" width="96" alt="Adober"> | **Adober** | Aigua / Terra | Castor. El treball del cuir i el riu Méder. | Evoluciona de Pellisser (nivell 25) | 79/63/71/63 |
-| 076 | <img src="img/076.png" width="96" alt="Aturaire"> | **Aturaire** | Normal / Lluitador | Gos d'atura. Pasturatge de ramats al Lluçanès. | — | 68/70/58/58 |
+| 076 | <img src="img/076.png" width="96" alt="Aturaire"> | **Aturaire** | Normal / Lluita | Gos d'atura. Pasturatge de ramats al Lluçanès. | — | 68/70/58/58 |
 | 077 | <img src="img/077.png" width="96" alt="Ovellana"> | **Ovellana** | Normal / Planta | Ovella. Ramats de muntanya i llana. | — | 74/58/64/58 |
-| 078 | <img src="img/078.png" width="96" alt="Galliner"> | **Galliner** | Volador / Lluitador | Gall. El mercat setmanal de la plaça Major. | — | 58/70/58/72 |
+| 078 | <img src="img/078.png" width="96" alt="Galliner"> | **Galliner** | Volador / Lluita | Gall. El mercat setmanal de la plaça Major. | — | 58/70/58/72 |
 | 079 | <img src="img/079.png" width="96" alt="Trinxat"> | **Trinxat** | Planta / Foc | Porquet / talp. Col d'hivern i patata de muntanya. | — | 64/66/64/64 |
 | 080 | <img src="img/080.png" width="96" alt="Carboner"> | **Carboner** | Volador / Foc | Mallerenga carbonera. Obagues del Montseny, on es feia carbó de llenya. | — | 58/66/58/78 |
 | 081 | <img src="img/081.png" width="96" alt="Campanut"> | **Campanut** | Volador / Fantasma | Ratpenat. Campanars romànics. | Evoluciona a Romànic al nivell 32 | 46/46/50/66 |
@@ -92,13 +92,13 @@ Valors base: vida / atac / defensa / velocitat.
 | 084 | <img src="img/084.png" width="96" alt="Submergit"> | **Submergit** | Aigua / Psíquic | Esperit aquàtic. El poble vell de Sant Romà de Sau. | Evoluciona de Campanar (nivell 32) | 73/63/67/69 |
 | 085 | <img src="img/085.png" width="96" alt="Bruixot"> | **Bruixot** | Sinistre / Psíquic | Gat negre. Llegendes de bruixes del Lluçanès. | Evoluciona a Aquellarre al nivell 32 | 46/54/50/58 |
 | 086 | <img src="img/086.png" width="96" alt="Aquellarre"> | **Aquellarre** | Sinistre / Fada | Gat fer / corb. La pedra de les bruixes i les nits de lluna. | Evoluciona de Bruixot (nivell 32) | 63/71/67/75 |
-| 087 | <img src="img/087.png" width="96" alt="Bandoler"> | **Bandoler** | Sinistre / Lluitador | Llop. Els boscos de les Guilleries. | Evoluciona a Serrallonga al nivell 32 | 46/66/46/52 |
+| 087 | <img src="img/087.png" width="96" alt="Bandoler"> | **Bandoler** | Sinistre / Lluita | Llop. Els boscos de les Guilleries. | Evoluciona a Serrallonga al nivell 32 | 46/66/46/52 |
 | 088 | <img src="img/088.png" width="96" alt="Serrallonga"> | **Serrallonga** | Sinistre / Acer | Llop alfa. El mite del bandoler d'Osona. | Evoluciona de Bandoler (nivell 32) | 63/71/77/59 |
 | 089 | <img src="img/089.png" width="96" alt="Nummulit"> | **Nummulit** | Roca / Aigua | Nummulit. Fòssil en forma de moneda, a les margues de l'Eocè de la Plana. | Evoluciona a Eocè al nivell 32 | 56/46/60/36 |
 | 090 | <img src="img/090.png" width="96" alt="Eocè"> | **Eocè** | Roca / Drac | Monstre marí antic. L'antic mar que cobria la Plana de Vic. | Evoluciona de Nummulit (nivell 32) | 63/75/77/53 |
 | 091 | <img src="img/091.png" width="96" alt="Focfatu"> | **Focfatu** | Fantasma / Foc | Llumenera. Llums nocturnes als aiguamolls i boscos. | — | 58/66/62/70 |
 | 092 | <img src="img/092.png" width="96" alt="Ermità"> | **Ermità** | Psíquic / Roca | Tortuga vella. Ermites aïllades (Sant Sebastià…). | — | 58/58/76/54 |
-| 093 | <img src="img/093.png" width="96" alt="Gegantó"> | **Gegantó** | Lluitador / Fada | Gòlem. Els gegants i el bestiari festiu d'Osona. | — | 58/70/62/64 |
+| 093 | <img src="img/093.png" width="96" alt="Gegantó"> | **Gegantó** | Lluita / Fada | Gòlem. Els gegants i el bestiari festiu d'Osona. | — | 58/70/62/64 |
 | 094 | <img src="img/094.png" width="96" alt="Mulassa"> | **Mulassa** | Normal / Fada | Mula. El bestiari tradicional de festa major. | — | 68/58/62/64 |
 | 095 | <img src="img/095.png" width="96" alt="Ombrívol"> | **Ombrívol** | Sinistre / Volador | Corb. La foscor dels boscos tancats a l'hivern. | — | 58/66/58/78 |
 | 096 | <img src="img/096.png" width="96" alt="Terdrac"> | **Terdrac** | Aigua / Drac · llegendària | Drac fluvial. L'esperit del riu Ter, eix de la comarca. | — | 110/112/100/100 |
@@ -108,6 +108,7 @@ Valors base: vida / atac / defensa / velocitat.
 | 100 | <img src="img/100.png" width="96" alt="Ausona"> | **Ausona** | Acer / Psíquic · llegendària | Quimera / bou alat. L'origen de Vic (Ausa): camp, pedra i cultura. | — | 100/100/118/96 |
 | 101 | <img src="img/101.png" width="96" alt="Plenilúnia"> | **Plenilúnia** | Llum / Fada · llegendària | Esperit de la lluna. La lluna sencera, refeta amb els vuit bocins al Gorg del Saule. | — | 100/100/108/112 |
 | 102 | <img src="img/102.png" width="96" alt="Escolanet"> | **Escolanet** | Fada · llegendària | Talla de fusta. Vetlla les almoines del santuari de Rocaprevera, a Torelló. | — | 100/100/104/106 |
+| 103 | <img src="img/103.png" width="96" alt="Eclipsi"> | **Eclipsi** | Psíquic / Sinistre · llegendària | La cara fosca de la lluna. Quan la lluna es va tornar a fer sencera, la pols que va sobrar es va ajuntar al cim del Puigsacalm. No és de ningú. | — | 112/120/116/124 |
 
 ---
 

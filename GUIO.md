@@ -99,8 +99,8 @@ d'un quadern, de boix: el **Quadern de criatures** (`quadern`).
 
 **La teva missió**: 1. Recuperar els 8 bocins de la lluna. 2. Omplir el quadern amb totes les criatures d'Osona.
 
-La Sala del Ter, aquí a Torelló, és l'última: en Segimon només rep qui ja en porta set. (El porter de la sala diu que
-en Segimon és a l'Ajuntament, en una reunió pel tema dels pisos ocupats del poble, «i això va per llarg».)
+La Sala del Ter, aquí a Torelló, és l'última: en Dan només rep qui ja en porta set. (El porter de la sala diu que
+en Dan és a l'Ajuntament, en una reunió pel tema dels pisos ocupats del poble, «i això va per llarg».)
 
 - «La primera sala és a Manlleu, al sud… però els nyerros han tancat el camí. Diuen que les ordres vénen de dalt de
   Bellmunt.»
@@ -190,10 +190,10 @@ asseu»); i a Roda, una pagesa. Quan obres les comportes de Sau, el Ter torna a 
   feina. Les teves criatures, igual.» Només hi combat qui porta sis bocins.
 - **Després**: «Carregat i descarregat!» / «Ara et queda l'últim, a Torelló, a la Sala del Ter.»
 
-### 8 · Torelló, la Sala del Ter · Mestre Segimon Serrallonga (Aigua) → `boci8` ✅
+### 8 · Torelló, la Sala del Ter · Mestre Dan Peralbo (Aigua) → `boci8` ✅
 - **La sala**: s'obre quan portes set bocins (`set_bocins`); abans, l'aprenent Marc.
-- **Segimon**: «Tota la vida he traduït poetes. I sé que, a vegades, el que importa no és la paraula, sinó el que vol
-  dir.» / «Tu vas voler pescar la lluna. Doncs ara veurem si saps tornar-la a fer sencera!»
+- **Dan**: «El Ter m'ho ha ensenyat tot: a vegades baixa ple i a vegades prim, però sempre arriba on ha
+  d'arribar.» / «Tu vas voler pescar la lluna. Doncs ara veurem si saps tornar-la a fer sencera!»
 - **Després**: «Amb aquest, ja els tens tots vuit.»
   - «Però mira el Ter: mai no l'havia vist tan prim. Diuen que la Capitana dels nyerros s'ha tancat al pantà de
     Sau i hi ha tancat les comportes. Ves a Roda, agafa el camí de llevant fins a
@@ -291,7 +291,7 @@ amb les finestres enceses, i la gent a la riba.
   miren!»
 - Un **avi**: «Jo era petit quan em van dir pescallunes per primer cop. Em vaig enfadar molt. Avui, no sé per què, em
   fa gràcia.»
-- **En Segimon**: «Fa molts anys, un noi del molí va voler pescar la lluna i un altre noi se'n va riure. Des
+- **En Dan**: «Fa molts anys, un noi del molí va voler pescar la lluna i un altre noi se'n va riure. Des
   d'aleshores, ens diuen pescallunes. Avui ningú no riurà. Agafa el cove, fica't al riu i torna-la a fer sencera.»
 
 ### Escena 2 · La lluna sencera (escena dibuixada) ✅
@@ -307,7 +307,7 @@ i la pots capturar.
 - Si la captures: «La Plenilúnia s'ha quedat amb tu.»
 - Si la guanyes: «La Plenilúnia torna a pujar al cel.»
 - En tots dos casos, «la lluna brilla més que mai» (`plenilunia`).
-- Si fuges o perds, hi pots tornar parlant amb en Segimon.
+- Si fuges o perds, hi pots tornar parlant amb en Dan.
 
 ### Escena 4 · Epíleg ✅
 Tu i la Laia, a la riba, mirant la lluna sencera:
@@ -320,8 +320,7 @@ Tu i la Laia, a la riba, mirant la lluna sencera:
 3. «I diuen que, des d'aquella nit, quan a algú de Torelló li diuen pescallunes, ja no s'enfada: somriu.»
 4. **FI.** «Pescallunes, una història d'Osona. Gràcies per jugar!» (`fi`)
 
-Després, en Segimon es queda a la vora del Ter: «Cada nit, ara, la lluna es mira al Ter sencera. Hi ha paraules que no
-calen traduir: aquesta n'és una.» ✅
+Després, en Dan es queda a la vora del Ter: «Cada nit, ara, la lluna es mira al Ter sencera. I tot Torelló la mira amb ella.» ✅
 
 ---
 
@@ -330,7 +329,7 @@ calen traduir: aquesta n'és una.» ✅
 ### L'endemà, a casa
 Després dels crèdits, et despertes a casa (`fi`). El pare o la mare: «Bon dia! Ahir vas tornar tan tard de la vora del
 Ter que t'has adormit amb la roba posada.» / «Tota la vila parla de tu: la lluna, sencera! La Laia diu que ella també
-hi era. Que consti.» I t'explica el que ha dit en Segimon: hi ha criatures noves per Osona, i el Consell et vol tornar
+hi era. Que consti.» I t'explica el que ha dit en Dan: hi ha criatures noves per Osona, i el Consell et vol tornar
 a veure.
 
 ### Les llegendàries
@@ -343,6 +342,16 @@ derrotes, hi tornen a ser.
 - El **Cinglerei** (Roca i Volador), baixat dels Cingles de Tavertet, a les roques de Bellmunt (nivell 60).
 - El **Guillerdrac** (Planta i Drac), entre els castanyers del Camí de Viladrau (nivell 60).
 - L'**Ausona** (Acer i Psíquic), l'origen de Vic, entre les columnes del Temple Romà (nivell 62).
+- L'**Eclipsi** (Psíquic i Sinistre), la més forta de totes (nivell 70): la cara fosca de la lluna. Quan vas refer la
+  lluna, la pols que va sobrar es va ajuntar al **cim del Puigsacalm**. S'hi va pel creuament que hi ha just en entrar a Bellmunt, abans de pujar al santuari (abans del
+  final, una boira espessa tapa el camí). En Dan, a la vora del Ter, t'ho diu.
+
+Quan hi parles, la llegendària es desperta: franges de cinema, s'aixeca, el món tremola, crida, un esclat blanc i el
+seu nom en gran. En combat baixa del cel i llueix l'aura dels seus colors.
+
+### La llunera mestra
+En guanyar el comte Guifré (l'últim del Consell del Meandre), et dona la **llunera mestra**: només n'hi ha una, no es
+ven i no falla mai. «Guarda-la per a una criatura que t'ho valgui.»
 
 ### La revenja del Consell del Meandre
 A Casserres, cada membre del Consell et torna a reptar, catorze nivells més amunt («Ara que la lluna és sencera, el
@@ -398,6 +407,12 @@ vella…» La Montse: «Entre felicitat i ràbia, estem.» I l'avi: «Ja és a c
   escolanet`). Com les altres: si fuges, perds o el derrotes, hi torna a ser.
 - La talla de fusta continua al cambril, al costat de la Mare de Déu.
 
+
+## La bici d'en Melcior Mauri ✅
+En arribar a Manlleu, a la plaça, en **Melcior Mauri**, el ciclista de Manlleu, et dona una bicicleta: «A peu, Osona és
+molt gran.» Amb el botó **Y** hi puges i en baixes (si tens canya i mires l'aigua, Y continua sent pescar). En bici vas
+més del doble de ràpid; a dins de les cases, a mà.
+
 ---
 
 ## Què falta per fer
@@ -408,7 +423,7 @@ Tot el que s'havia decidit ja és al joc (4/12/2026):
 - [x] El Ter cada cop més prim: l'aigua baixa una mica amb cada bocí, i la gent de Torelló, Manlleu i Roda en parla.
 - [x] El Camí de Sau i el pantà, amb el campanar de Sant Romà, la presa i les comportes.
 - [x] La Capitana Elisenda i el Lloctinent Garriga a la presa, i els nyerros del camí.
-- [x] La marca `sau`: Casserres tancat fins llavors, i el Segimon que t'hi envia.
+- [x] La marca `sau`: Casserres tancat fins llavors, i el Dan que t'hi envia.
 - [x] El Terdrac al campanar.
 - [x] L'epíleg amb Sau ple.
 
