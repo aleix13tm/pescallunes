@@ -4,3 +4,5 @@ Un joc de criatures d'estil 16 bits ambientat a Osona. Hi jugues des del navegad
 **https://aleix13tm.github.io/pescallunes/**
 
 A l'ordinador: fletxes per caminar, Z = A, X = B, Enter = START.
+
+El quadern de criatures (la pokedex), amb els dibuixos: [quadern/](quadern/README.md).
