@@ -384,16 +384,16 @@ no són ningú real). Quan els guanyes, fugen, i darrere una màquina hi ha l'es
 El tornes a pujar a Rocaprevera i el poses al cambril (`escola_rocaprevera`). La de l'Aplec: «Entre felicitat i
 ràbia, estem. Però ja és a casa.» Aquella nit, si hi tornes, l'urna brilla una mica…
 
-### La criatura: l'Almoiner
-- Llegendària del postgame, número 102, nivell 60. Planta (és de fusta) i Fada (vetlla el santuari). El nom ve de les
-  almoines: res de diminutius.
+### La criatura: l'Escolanet
+- Llegendària del postgame, número 102, nivell 60. Planta (és de fusta) i Fada (vetlla el santuari). Es diu com la talla:
+  aquí el diminutiu té sentit, perquè és el seu nom.
 - Té forma d'escolà de fusta, amb l'urna al pit i una espelma de llum a les mans. Sobretot defensa.
 - Apareix al santuari, al costat del cambril, després de tornar l'escolà (`onlyIf escola_rocaprevera`, `unless
-  almoiner`). Com les altres: si fuges, perds o la derrotes, hi torna a ser.
-- Quan l'has capturada, el santuari torna a ser tranquil, i l'escolà de fusta segueix al seu lloc.
+  escolanet`). Com les altres: si fuges, perds o el derrotes, hi torna a ser.
+- Quan l'has capturat, el santuari torna a ser tranquil, i l'escolà de fusta segueix al seu lloc.
 
 ### Per decidir
-- El nom de la criatura (Almoiner és una proposta) i els tipus.
+- Els tipus de la criatura.
 - Per on s'entra a Rocaprevera des de Torelló.
 - Si fa falta el mapa de Can Tarrés o n'hi ha prou amb un racó de Torelló.
 
