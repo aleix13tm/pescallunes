@@ -1,0 +1,19 @@
+{
+  "name": "Pescallunes",
+  "short_name": "Pescallunes",
+  "description": "Els bocins de la lluna: un joc de criatures d'Osona.",
+  "lang": "ca",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#10163A",
+  "theme_color": "#1C2028",
+  "icons": [
+    { "src": "icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "llunera.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

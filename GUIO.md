@@ -335,16 +335,25 @@ a veure.
 ### Les llegendàries
 Es veuen al mapa. Si hi parles, combat, i es poden capturar. Només se'n van si les captures: si fuges, perds o les
 derrotes, hi tornen a ser.
-- La **Plenilúnia**: si no la vas capturar, torna a baixar al Gorg del Saule. Mira el reflex de la lluna i hi és
-  (nivell 55).
-- El **Terdrac**, al campanar de Sant Romà de Sau (nivell 50), si encara no el tens.
-- La **Boirareina** (Gel i Psíquic), la gran boira de la Plana, al Camí de la Plana (nivell 60).
-- El **Cinglerei** (Roca i Volador), baixat dels Cingles de Tavertet, a les roques de Bellmunt (nivell 60).
-- El **Guillerdrac** (Planta i Drac), entre els castanyers del Camí de Viladrau (nivell 60).
-- L'**Ausona** (Acer i Psíquic), l'origen de Vic, entre les columnes del Temple Romà (nivell 62).
+Des del 5/12/2026, com als jocs de sempre, totes vuit al seu cau: un racó apartat, al final d'un camí sense sortida,
+sense ningú més, amb la música de la llegenda. Abans del final, l'entrada és tancada.
+- La **Plenilúnia**: si no la vas capturar, torna a baixar a la terra, al **racó de la lluna**: una bassa amagada
+  darrere del Gorg del Saule, pel corriol de dalt, on la lluna sencera s'hi mira (nivell 55).
+- El **Terdrac**, dins de **Sant Romà de Sau**, l'església que el pantà va cobrir: la porta és al peu del campanar i
+  s'obre quan la presa torna a deixar baixar l'aigua (nivell 50), si encara no el tens.
+- La **Boirareina** (Gel i Psíquic), la gran boira de la Plana, al **cor de la boira**, camp a través des del Camí de
+  la Plana (nivell 60). Allà sempre hi fa boira.
+- El **Cinglerei** (Roca i Volador), a **la lleixa dels cingles**, un corriol que surt del Camí dels Cingles, arran de
+  cingle sobre el pantà (nivell 60).
+- El **Guillerdrac** (Planta i Drac), a **la castanyeda vella**, a tocar del Camí de Viladrau (nivell 60).
+- L'**Ausona** (Acer i Psíquic), l'origen de Vic, al **cor del temple**, per la porteta del fons del Temple Romà
+  (nivell 62).
 - L'**Eclipsi** (Psíquic i Sinistre), la més forta de totes (nivell 70): la cara fosca de la lluna. Quan vas refer la
   lluna, la pols que va sobrar es va ajuntar al **cim del Puigsacalm**. S'hi va pel creuament que hi ha just en entrar a Bellmunt, abans de pujar al santuari (abans del
-  final, una boira espessa tapa el camí). En Dan, a la vora del Ter, t'ho diu.
+  final, una boira espessa tapa el camí). Primer, la Serra del Puigsacalm, amb criatures; i, al final del corriol, el
+  cim, on només hi ha l'Eclipsi. En Dan, a la vora del Ter, t'ho diu.
+- L'**Escolanet**, quan tornes la talla a Rocaprevera: la porteta del **cambril**, al costat de l'altar, s'obre tota
+  sola, i a dins hi és (nivell 60).
 
 Quan hi parles, la llegendària es desperta: franges de cinema, s'aixeca, el món tremola, crida, un esclat blanc i el
 seu nom en gran. En combat baixa del cel i llueix l'aura dels seus colors.
@@ -412,6 +421,32 @@ vella…» La Montse: «Entre felicitat i ràbia, estem.» I l'avi: «Ja és a c
 En arribar a Manlleu, a la plaça, en **Melcior Mauri**, el ciclista de Manlleu, et dona una bicicleta: «A peu, Osona és
 molt gran.» Amb el botó **Y** hi puges i en baixes (si tens canya i mires l'aigua, Y continua sent pescar). En bici vas
 més del doble de ràpid; a dins de les cases, a mà.
+
+## El Collsacabra · El pont penjat de Rupit ✅
+Una història curta i opcional, a partir del pantà de Sau (nivells 46–52).
+
+- **El Camí dels Cingles**: de dalt del pantà de Sau, cingle amunt fins a Tavertet. Una excursionista («Pujar de Sau a
+  Tavertet a peu? És el millor de tot. Sobretot quan ja ets a dalt.») i una fotògrafa que fa tres hores que espera el
+  voltor («M'has fet girar… i ha passat.»).
+- **Tavertet**: l'hostalera et cura les criatures. Una noia: «Quan hi ha boira a la Plana, nosaltres som a sobre. Els de
+  Vic diuen que és sort. Nosaltres diem que és Tavertet.» Al mirador, un avi: als cingles hi vivia una criatura grossa
+  com un grifó (el **Cinglerei**, que després del final és a la lleixa dels cingles), i a Rupit, al pont penjat, «hi ha algú que salta».
+- **El Camí de Rupit**, pel pla: un pastor i una ciclista («A les pujades, em passen les cabres»), i el cartell del
+  Salt de Sallent.
+- **Rupit**: la veïna, al costat del pont: «Al mig del pont penjat s'hi ha plantat un Cingleroc. Salta, i el pont balla.
+  Diria que s'hi diverteix.» / «Ningú no gosa passar. I mig poble és a l'altra banda de la riera.»
+- **El Cingleroc** (nivell 52, salvatge): si el guanyes, «fa un bot, s'enfila cingle amunt i desapareix»; també el pots
+  capturar. Si fuges, continua saltant. Quan se'n va (`cingleroc_pont`), la veïna: «El pont penjat sempre balla una mica,
+  però ara només el que toca.» A l'altra banda, el carrer del Fossar, Sant Miquel, un avi que t'explica que el pont el
+  van fer els ferrers del poble, i tres lluneres blaves.
+- Quan t'hi acostes, cada salt del Cingleroc fa tremolar el pont; i quan hi parles, primer rugeix.
+
+## Escenes i ritme (5/12/2026) ✅
+- Els entrenadors que et veuen vénen caminant fins a tu; després tornen al seu lloc.
+- Els mestres, la lliga, la Capitana i la Laia es presenten amb el seu nom en gran abans del combat («ET REPTA!»).
+- Les bambes: el primer cop que tornes a casa després del gorg, la mare o el pare (qui no et cura) te les dona: «Les
+  vaig comprar per anar a córrer… i mira, encara són a la caixa.» Amb les bambes, mantenint B, corres.
+- Les portes es fonen en negre.
 
 ---
 
