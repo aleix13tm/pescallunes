@@ -1,6 +1,6 @@
 # Pescallunes · El guió
 
-La història sencera del joc, de la primera escena a la darrera (actualitzat el 4/12/2026). Els diàlegs de les parts
+La història sencera del joc, de la primera escena a la darrera (actualitzat el 5/12/2026). Els diàlegs de les parts
 fetes són els del joc (`World.kt` i `GameView.kt`); quan un text canviï allà, cal canviar-lo també aquí. Entre
 parèntesis, la marca de la partida (`flag`) que obre cada pas.
 
@@ -92,6 +92,14 @@ ajuden a viure. Però ara la feina és teva, pescallunes: has de recuperar els v
 lluna.» A cada poble hi ha un mestre que en guarda un. T'ensenya a caçar: una criatura petita que ronda pel molí, per
 provar-ho. Et dona 5 lluneres i 3 poms de farigola, i t'envia a Torelló, al Museu de la Torneria (`regal`).
 
+Si hi tornes, la Roser et cura les criatures i et diu on has d'anar (5/12/2026):
+- Sense el quadern: «Encara ets aquí? El director del Museu de la Torneria t'espera, a Torelló.»
+- Abans de Bellmunt: «Diuen que uns bandolers amb mocador vermell, els nyerros, han passat cap a Sant Pere de Torelló,
+  camí de Bellmunt.»
+- Després de Bellmunt: «Doncs ara, cap a Manlleu, Ter avall: allà hi ha la primera sala.»
+- Amb el primer bocí: «Un bocí de lluna! Ja ho deia jo, que de les il·lusions se'n treu alguna cosa.» / «I ara, a Roda
+  de Ter, encara més Ter avall.»
+
 ### Escena 6 · Torelló, el Museu de la Torneria ✅
 **Director**: «Tu deus ser qui va pescar la lluna del Gorg del Saule! Tot Torelló en parla. Bé, tot Torelló i mig Vic.»
 / «Si la lluna no torna a ser sencera abans del 31 de juliol vinent, s'apagarà. Per sempre.» T'ha tornejat les tapes
@@ -174,7 +182,7 @@ asseu»); i a Roda, una pagesa. Quan obres les comportes de Sau, el Ter torna a 
   el Dakar; jo, de moment, et guanyo a tu.» I després: «Demana-li una foto signada, que jo no m'hi atreveixo.»
 - **Laia Sanz**: «Al trial i al Dakar he après una cosa: quan no veus el camí, mira on poses la roda.» / «L'hauràs de
   guanyar sense posar el peu a terra!»
-- **Després**: «Ara, cap a Vic.»
+- **Després**: «Ara, cap a Vic, per Folgueroles i el Camí de la Plana.»
   - Afegeix: «Diuen que els nyerros hi han baixat i que vigilen els camins. Tu, com a la boira: mira on poses el
     peu.»
 
@@ -188,7 +196,8 @@ asseu»); i a Roda, una pagesa. Quan obres les comportes de Sau, el Ter torna a 
   - Afegeix: «Els nyerros? Els he dibuixat a tots. Amb els ulls ben rodons, no fan tanta por.»
 - **El cap de colla**: «Aquí fem castells: força, equilibri, valor i seny. Un castell aguanta si cadascú fa la seva
   feina. Les teves criatures, igual.» Només hi combat qui porta sis bocins.
-- **Després**: «Carregat i descarregat!» / «Ara et queda l'últim, a Torelló, a la Sala del Ter.»
+- **Després**: «Carregat i descarregat!» / «Ara et queda l'últim, a Torelló, a la Sala del Ter. Els nyerros ja no
+  tallen el camí de Manlleu: és el més curt.»
 
 ### 8 · Torelló, la Sala del Ter · Mestre Dan Peralbo (Aigua) → `boci8` ✅
 - **La sala**: s'obre quan portes set bocins (`set_bocins`); abans, l'aprenent Marc.
@@ -440,6 +449,16 @@ Una història curta i opcional, a partir del pantà de Sau (nivells 46–52).
   però ara només el que toca.» A l'altra banda, el carrer del Fossar, Sant Miquel, un avi que t'explica que el pont el
   van fer els ferrers del poble, i tres lluneres blaves.
 - Quan t'hi acostes, cada salt del Cingleroc fa tremolar el pont; i quan hi parles, primer rugeix.
+
+## Textos que segueixen la història (5/12/2026) ✅
+- A Sant Pere, l'avi canvia de conversa quan has fet fora el Lloctinent de Bellmunt (`cami_manlleu`), no amb el segon
+  bocí.
+- A Torelló, el nen i el mossèn de Sant Feliu ja no parlen de «aquesta nit» tot el joc: tenen una frase per al
+  principi, una per quan ja portes bocins (el nen) i una per després del final.
+- En Dan, al postgame, t'envia a la bassa amagada darrere del gorg, on ara hi ha la Plenilúnia.
+- Els rètols de Manlleu i de Taradell diuen totes les sortides (Vic, Seva).
+- Entrenadors que es deien igual que uns altres tenen nom propi: Oriol, Ermengol, Gerard, Txell, Mercè, Laura, Teresa i
+  Dolors.
 
 ## Escenes i ritme (5/12/2026) ✅
 - Els entrenadors que et veuen vénen caminant fins a tu; després tornen al seu lloc.
